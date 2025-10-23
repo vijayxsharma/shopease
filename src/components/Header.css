@@ -1,0 +1,152 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #131921;
+  color: white;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  flex-wrap: wrap;
+}
+
+.logo a {
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.search-bar {
+  flex: 1;
+  display: flex;
+  margin: 10px 20px;
+  max-width: 600px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 2px 0 0 2px;
+  font-size: 14px;
+}
+
+.search-bar button {
+  padding: 8px 12px;
+  border: none;
+  background-color: #febd69;
+  border-radius: 0 2px 2px 0;
+  cursor: pointer;
+}
+
+.right-menu {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Login & Sign Up */
+.login-link, .signup-link {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.login-link:hover, .signup-link:hover {
+  background-color: #232f3e;
+}
+
+/* Account dropdown */
+.account-lists {
+  position: relative;
+  cursor: pointer;
+  user-select: none;
+  padding: 5px 10px;
+}
+
+.account-lists .dropdown {
+  position: absolute;
+  top: 35px;
+  right: 0;
+  background-color: white;
+  color: black;
+  border: 1px solid #ccc;
+  width: 160px;
+  border-radius: 4px;
+  padding: 10px 0;
+  z-index: 10;
+}
+
+.account-lists .dropdown ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.account-lists .dropdown li {
+  padding: 8px 16px;
+}
+
+.account-lists .dropdown li:hover {
+  background-color: #f0f0f0;
+}
+
+/* Cart */
+.cart a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+}
+
+.cart a:hover {
+  background-color: #232f3e;
+  border-radius: 4px;
+}
+
+/* Responsive Header */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-bar {
+    order: 3;
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .right-menu {
+    justify-content: space-around;
+    flex-wrap: wrap;
+  }
+
+  .logo a {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-bar input {
+    font-size: 12px;
+    padding: 6px;
+  }
+
+  .search-bar button {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+
+  .right-menu {
+    gap: 8px;
+  }
+
+  .login-link, .signup-link, .cart a {
+    padding: 4px 6px;
+    font-size: 13px;
+  }
+}
